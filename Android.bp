@@ -6,6 +6,7 @@ soong_namespace {
     imports: [
         "device/prize/camera",
         "vendor/prize/camera",
+        "vendor/advan/X1",
     ],
 }
 
